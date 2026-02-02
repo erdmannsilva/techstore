@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: br.com.t2_fat.techstore.services.ProductServiceTest
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.957 s -- in br.com.t2_fat.techstore.services.ProductServiceTest

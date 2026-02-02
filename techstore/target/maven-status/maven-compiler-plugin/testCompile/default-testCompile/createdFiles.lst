@@ -1,0 +1,4 @@
+br\com\t2_fat\techstore\repository\ProductRepositoryTest.class
+br\com\t2_fat\techstore\services\ProductServiceTest.class
+br\com\t2_fat\techstore\api\ProductRestControllerTest.class
+br\com\t2_fat\techstore\TechstoreApplicationTests.class
